@@ -74,7 +74,22 @@
 
 ---
 
-## Phase 6: Polish & Cross-Cutting Concerns
+## Phase 6: User Story 5 - Handle Division by Zero (Priority: P1)
+
+**Goal**: Ensure the `divide` function gracefully handles attempts to divide by zero.
+
+### Tests for User Story 5
+> **NOTE: Write these tests FIRST, ensure they FAIL before implementation**
+
+- [ ] T016 [US5] Write failing unit test for `divide` function to raise `ZeroDivisionError` when dividing by zero in `tests/test_operations.py`.
+
+### Implementation for User Story 5
+
+- [ ] T017 [US5] Modify `divide` function in `src/calculator/operations.py` to raise `ZeroDivisionError` when dividing by zero.
+
+---
+
+## Phase 7: Polish & Cross-Cutting Concerns
 
 **Purpose**: Finalize the feature by adding documentation and running checks.
 
