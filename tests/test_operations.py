@@ -56,3 +56,8 @@ def test_divide_by_negative_number():
 
 def test_divide_decimal_numbers():
     assert divide(5, 2) == 2.5
+
+def test_divide_by_zero_raises_error():
+    import pytest
+    with pytest.raises(ZeroDivisionError):
+        divide(10, 0)
