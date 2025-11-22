@@ -1,0 +1,8 @@
+pyproject.toml
+src/calculator/__init__.py
+src/calculator/operations.py
+src/calculator_project.egg-info/PKG-INFO
+src/calculator_project.egg-info/SOURCES.txt
+src/calculator_project.egg-info/dependency_links.txt
+src/calculator_project.egg-info/top_level.txt
+tests/test_operations.py
